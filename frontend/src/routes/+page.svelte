@@ -6,12 +6,5 @@
 	let { data }: { data: PageData } = $props();
 </script>
 
-<h1>Items</h1>
-<ul>
-	{#each data.items as item}
-		<div>
-			<h3>{item.title}</h3>
-			<p>{item.body}</p>
-		</div>
-	{/each}
-</ul>
+<h1>Home</h1>
+<a href="/posts">Posztok</a>
